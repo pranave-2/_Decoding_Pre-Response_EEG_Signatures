@@ -1,0 +1,9 @@
+Analysis,Choice,Accuracy,Confid.
+Uncorrected,0.005 / 0.010,0.003 / 0.009,0.006 / 0.010
+"Residualized, linear",0.009 / 0.027,0.419 / 0.462,0.231 / 0.462
+"Residualized, spline",0.005 / 0.015,0.462 / 0.809,0.405 / 0.809
+Increment over RT,0.010 / 0.030,0.169 / 0.338,0.776 / 0.776
+"Terciles, cut points",0.006 / 0.018,0.087 / 0.174,0.664 / 0.664
+"Terciles, rank thirds",0.010 / 0.030,0.105 / 0.210,0.588 / 0.588
+"Deciles, same-bin pairs",0.008 / 0.024,0.310 / 0.619,0.749 / 0.749
+RT-matched,0.292 / 0.875,0.618 / 1.000,0.664 / 1.000

@@ -1,0 +1,116 @@
+{
+ "accuracy": {
+  "all_trials_batch(first manuscript) | quantile_cuts(first manuscript)": {
+   "mean": 0.5173273442185308,
+   "n": 24,
+   "p_t_onesided": 0.030390045419386075,
+   "ci95": [
+    0.5000441729140247,
+    0.5337778629421421
+   ]
+  },
+  "all_trials_batch(first manuscript) | rank_thirds(R1)": {
+   "mean": 0.5155586364493834,
+   "n": 24,
+   "p_t_onesided": 0.04386486652362065,
+   "ci95": [
+    0.49853415908267196,
+    0.5320458090532252
+   ]
+  },
+  "retained_batch(canonical) | quantile_cuts(first manuscript)": {
+   "mean": 0.517130536263126,
+   "n": 24,
+   "p_t_onesided": 0.033116400122612404,
+   "ci95": [
+    0.5002261224857352,
+    0.5341749590531756
+   ]
+  },
+  "retained_batch(canonical) | rank_thirds(R1)": {
+   "mean": 0.5149603828121202,
+   "n": 24,
+   "p_t_onesided": 0.0556423685773976,
+   "ci95": [
+    0.4975108111689763,
+    0.5321550643309082
+   ]
+  }
+ },
+ "choice": {
+  "all_trials_batch(first manuscript) | quantile_cuts(first manuscript)": {
+   "mean": 0.528344601627771,
+   "n": 24,
+   "p_t_onesided": 0.005582345111505149,
+   "ci95": [
+    0.5091199717194648,
+    0.5487518538383599
+   ]
+  },
+  "all_trials_batch(first manuscript) | rank_thirds(R1)": {
+   "mean": 0.5261974025739983,
+   "n": 24,
+   "p_t_onesided": 0.007621008109509049,
+   "ci95": [
+    0.5074552259834979,
+    0.5459780939420608
+   ]
+  },
+  "retained_batch(canonical) | quantile_cuts(first manuscript)": {
+   "mean": 0.5298328688230943,
+   "n": 24,
+   "p_t_onesided": 0.003949651230016485,
+   "ci95": [
+    0.5106660645347347,
+    0.5500547189709466
+   ]
+  },
+  "retained_batch(canonical) | rank_thirds(R1)": {
+   "mean": 0.5278176226656328,
+   "n": 24,
+   "p_t_onesided": 0.005321698977844159,
+   "ci95": [
+    0.5090672545879482,
+    0.5476763911659914
+   ]
+  }
+ },
+ "confidence": {
+  "all_trials_batch(first manuscript) | quantile_cuts(first manuscript)": {
+   "mean": 0.49536808118801323,
+   "n": 23,
+   "p_t_onesided": 0.6185198459865003,
+   "ci95": [
+    0.46606343895024444,
+    0.5236634620649627
+   ]
+  },
+  "all_trials_batch(first manuscript) | rank_thirds(R1)": {
+   "mean": 0.4993396515882928,
+   "n": 23,
+   "p_t_onesided": 0.5176744557496716,
+   "ci95": [
+    0.471650362034314,
+    0.5273410823446805
+   ]
+  },
+  "retained_batch(canonical) | quantile_cuts(first manuscript)": {
+   "mean": 0.49389367701097536,
+   "n": 23,
+   "p_t_onesided": 0.6484882883073512,
+   "ci95": [
+    0.46300772052124245,
+    0.5227926437558678
+   ]
+  },
+  "retained_batch(canonical) | rank_thirds(R1)": {
+   "mean": 0.49614357429420175,
+   "n": 23,
+   "p_t_onesided": 0.5898859781860862,
+   "ci95": [
+    0.4636076377877212,
+    0.5268102075742075
+   ]
+  }
+ }
+}

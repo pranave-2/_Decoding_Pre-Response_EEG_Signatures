@@ -13,7 +13,7 @@ import numpy as np, scipy.io as sio, scipy.signal as ss
 warnings.filterwarnings("ignore")
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, ROOT)
 import dl
-OUT = os.path.join(HERE, "features"); TMP = os.path.join(ROOT, "raw_tmp"); os.makedirs(OUT, exist_ok=True); os.makedirs(TMP, exist_ok=True)
+OUT = os.path.join(HERE, "features_v3"); TMP = os.path.join(ROOT, "raw_tmp"); os.makedirs(OUT, exist_ok=True); os.makedirs(TMP, exist_ok=True)
 FS = 1000; Q = 4
 # decimation filter exactly as scipy.signal.decimate(x, 4) builds it (IIR, n=8, Chebyshev I, rp=0.05, Wn=0.8/q)
 SOS_DEC = ss.cheby1(8, 0.05, 0.8 / Q, output="sos")
@@ -63,11 +63,14 @@ def process(sub, r):
 
 def fetch(sub, r):
     ev, dt = f"{TMP}/ev_{sub}_{r}.mat", f"{TMP}/dat_{sub}_{r}.mat"; base = f"sub-{sub:02d}/EEG/"
-    if not os.path.exists(ev): dl.get(base + f"EEG_events_sub-{sub:02d}_run-{r:02d}.mat", ev, workers=1)
-    if not os.path.exists(dt): dl.get(base + f"EEG_data_sub-{sub:02d}_run-{r:02d}.mat", dt)
+    # download to a .part file and rename on success: an interrupted run can no longer leave a full-size sparse file that is mistaken for a complete download
+    if not os.path.exists(ev):
+        dl.get(base + f"EEG_events_sub-{sub:02d}_run-{r:02d}.mat", ev + ".part", workers=1); os.replace(ev + ".part", ev)
+    if not os.path.exists(dt):
+        dl.get(base + f"EEG_data_sub-{sub:02d}_run-{r:02d}.mat", dt + ".part"); os.replace(dt + ".part", dt)
 
 def main():
-    todo = [(s, r) for s in range(1, 25) for r in (1, 2) if not os.path.exists(f"{OUT}/sub-{s:02d}_run-{r:02d}.npz")]
+    todo = [(s, r) for s in list(range(10, 25)) + list(range(1, 10)) for r in (1, 2) if not os.path.exists(f"{OUT}/sub-{s:02d}_run-{r:02d}.npz")]   # participants 10-24 first (1-9 already have the six main variants from the first pass)
     q = queue.Queue(maxsize=1)
     def producer():
         for s, r in todo:

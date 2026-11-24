@@ -1,0 +1,8 @@
+Operation,Specification,After window end?
+Band-pass 0.5–40 Hz (supplied),"Listed before the resampling to 1000 Hz; type, order, phase, edge handling not stated",Not determinable
+Resampling to 1000 Hz (supplied),Method and anti-alias filter not stated,Not determinable
+"Template subtraction, 12 ms median filter, component removal (supplied)",Partly documented; temporal support not stated,Not determinable
+"Baseline, 100 ms before stimulus (supplied)",Earlier samples only,No
+Decimation to 250 Hz (this study),"Zero phase, Chebyshev I, order 8; kernel below 0.001 of its peak beyond 112 ms; odd extension at run ends only",0.25% of kernel weight
+Window mean (this study),Boxcar over the window samples,No
+"Normalization, RT regression (this study)",Statistics of the participant's retained trials,Batch (Section 4.2)
